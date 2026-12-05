@@ -1,0 +1,17 @@
+{
+  "name": "zigbee2mqtt-hue-entertainment",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Zigbee2MQTT external extension that lets hue-entertainment stream to Hue lights without a Hue bridge",
+  "license": "Apache-2.0",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "ws": "^8.18.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
